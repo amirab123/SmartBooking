@@ -1,20 +1,35 @@
-<<<<<<< HEAD
-# React + Vite
+# 🏠 SmartBooking
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SmartBooking est une application web de réservation développée avec React.  
+Elle permet de rechercher des lieux, voir les détails et effectuer une réservation via un formulaire interactif.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Démo
+<img width="1895" height="808" alt="image" src="https://github.com/user-attachments/assets/4fcc57b5-b760-4561-b561-f6615ccd7818" />
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies utilisées
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# SmartBooking
->>>>>>> 5e25a041c747db0c83272b00f07598bf41393ac8
+- React.js
+- React Router DOM
+- JavaScript (ES6)
+- Tailwind CSS
+- Fetch API (données externes)
+
+---
+
+## ✨ Fonctionnalités
+
+- 🔍 Recherche et filtrage des éléments
+- 📄 Page détails dynamique
+- 📝 Formulaire de réservation
+- 🔐 Login fake (localStorage)
+- 📱 Design responsive
+- 🎨 Interface moderne avec Tailwind
+
+---
+
+
